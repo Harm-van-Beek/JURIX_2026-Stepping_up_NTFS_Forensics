@@ -2,7 +2,7 @@
 
 This repository contains supplementary material for the following submission:
 
-Lorenz Hornung, Jesse Heyninck, and Harm van Beek, *Stepping up NTFS Forensics: Computing Normal NTFS Timestamp Structures.*
+Lorenz Hornung, Jesse Heyninck, and Harm van Beek. Stepping up NTFS Forensics: Computing Normal NTFS Timestamp Structures. In *Legal Knowledge and Information Systems (JURIX 2026)*, pp. 308-319, 2026. DOI: [10.3233/FAIA261399](https://doi.org/10.3233/FAIA261399).
 
 # Content
 
